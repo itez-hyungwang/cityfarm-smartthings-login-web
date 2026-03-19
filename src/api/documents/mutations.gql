@@ -1,0 +1,6 @@
+mutation RenewToken($accessToken: String!, $refreshToken: String!) {
+  renewToken(accessToken: $accessToken, refreshToken: $refreshToken) {
+    accessToken
+    refreshToken
+  }
+}

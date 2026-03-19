@@ -1,0 +1,18 @@
+.tinymce *:not(img, table, tr, td, p) {
+  all: revert;
+}
+
+.tinymce img {
+  max-width: 100%;
+}
+.tinymce {
+  white-space: normal !important;
+}
+.tinymce .tablepress-wrap {
+  width: 100%;
+  overflow: auto;
+}
+
+.tinymce :is(table, tr, td) {
+  border-width: 1px;
+}
